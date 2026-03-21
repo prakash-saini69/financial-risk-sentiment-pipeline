@@ -20,3 +20,10 @@ data/raw/
 data/processed/
 outputs/
 .env
+
+
+# Jupyter notebook auto-saves
+.ipynb_checkpoints/
+
+# Power BI files (these can be too large for GitHub)
+*.pbix
