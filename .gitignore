@@ -8,3 +8,15 @@ wheels/
 
 # Virtual environments
 .venv
+
+
+
+
+
+.venv/
+__pycache__/
+*.pyc
+data/raw/
+data/processed/
+outputs/
+.env
